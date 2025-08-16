@@ -1,0 +1,25 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Api
+build_property.RootNamespace = Api
+build_property.ProjectDir = C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\Trila\Trila-Backend\src\trila-mrep-api\Api\
+build_property.RazorLangVersion = 7.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\HOD-SW\OneDrive\Documents\Software_Repos\Trila\Trila-Backend\src\trila-mrep-api\Api
+build_property._RazorSourceGeneratorDebug = 
+
+[C:/Users/HOD-SW/OneDrive/Documents/Software_Repos/Trila/Trila-Backend/src/trila-mrep-api/Api/Views/ForgotPasswordMail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRm9yZ290UGFzc3dvcmRNYWlsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/HOD-SW/OneDrive/Documents/Software_Repos/Trila/Trila-Backend/src/trila-mrep-api/Api/Views/SendVerificationMail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VuZFZlcmlmaWNhdGlvbk1haWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
